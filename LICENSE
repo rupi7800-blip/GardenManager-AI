@@ -1,13 +1,12 @@
 LICENZA D'USO PRIVATO - TUTTI I DIRITTI RISERVATI
-Versione 1.0 - 19 dicembre 2026
+Versione 1.1 - 19 dicembre 2026
 
-Copyright (c) 2026 Roberto Fadini (rupi7800-blip). Tutti i diritti riservati.
+Copyright (c) 2026 rupi7800-blip. Tutti i diritti riservati.
 
 Questo documento è la licenza di tutto il software, i testi, i dati, le
 immagini e ogni altro contenuto di questo repository (di seguito "il
 Progetto"), salvo quanto indicato all'articolo 7. L'autore e titolare dei
-diritti è Roberto Fadini, account GitHub "rupi7800-blip" (di seguito
-"l'Autore").
+diritti è l'utente GitHub "rupi7800-blip" (di seguito "l'Autore").
 
 Il Progetto NON è software libero né open source. Chi lo scarica, lo apre, lo
 esegue o lo consulta accetta questa licenza.
@@ -21,21 +20,27 @@ revocabile, per usare il Progetto soltanto ad USO PRIVATO: cioè per proprio
 uso personale o familiare, senza scopo di lucro e senza renderlo accessibile
 ad altre persone.
 
+Per questo uso privato è consentito anche copiare il Progetto, modificarlo,
+adattarlo e migliorarlo. Le copie e le versioni modificate o migliorate
+restano soggette a questa stessa licenza, devono conservarla e restano
+private: non possono essere condivise né commercializzate (art. 2).
+
 ----------------------------------------------------------------------------
 Art. 2 - Cosa NON è consentito senza autorizzazione scritta dell'Autore
 ----------------------------------------------------------------------------
 Senza autorizzazione scritta dell'Autore è vietato:
 
-a) copiare il Progetto o parti di esso, in qualsiasi forma (fa eccezione la
-   sola copia di sicurezza personale e quella tecnicamente necessaria per
-   usarlo, come previsto dalla legge);
-b) modificarlo, adattarlo, tradurlo, scomporlo o ricavarne opere derivate;
-c) condividerlo, pubblicarlo, ospitarlo, distribuirlo, prestarlo o renderlo
-   accessibile a terzi, anche gratuitamente e anche in parte (per esempio
-   con un fork pubblico, un sito, un'app o un archivio condiviso);
+a) usare copie o versioni modificate fuori dall'uso privato di cui all'art. 1;
+b) togliere o sostituire questa licenza nelle copie e nelle versioni
+   modificate o migliorate;
+c) condividere il Progetto, o una sua copia o versione modificata o
+   migliorata, anche in parte, con altri: pubblicarlo, ospitarlo,
+   distribuirlo, prestarlo o renderlo accessibile a terzi, anche
+   gratuitamente (per esempio con un fork pubblico, un sito, un'app o un
+   archivio condiviso);
 d) venderlo, noleggiarlo, concederlo in licenza, offrirlo come servizio o
-   comunque commercializzarlo, anche in parte, e usarlo per produrre un
-   guadagno diretto o indiretto;
+   comunque commercializzarlo, anche in parte e anche se modificato o
+   migliorato, e usarlo per produrre un guadagno diretto o indiretto;
 e) rimuovere o alterare questa licenza, l'indicazione dell'Autore o ogni
    altro avviso di diritto d'autore.
 
@@ -54,10 +59,11 @@ Art. 4 - Citazione dell'autore
 In ogni uso consentito o autorizzato deve essere sempre citato l'Autore,
 con la dicitura:
 
-    "Roberto Fadini (rupi7800-blip)"
+    "rupi7800-blip"
 
-La citazione deve essere visibile e non può essere tolta, nascosta o
-attribuita ad altri. Chi presenta il Progetto come opera propria viola
+La citazione deve essere visibile, anche nelle copie e nelle versioni
+modificate o migliorate, e non può essere tolta, nascosta o attribuita ad
+altri. Chi presenta il Progetto come opera propria viola
 questa licenza.
 
 ----------------------------------------------------------------------------
